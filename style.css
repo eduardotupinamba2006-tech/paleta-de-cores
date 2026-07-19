@@ -1,0 +1,13 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+body { min-height: 100vh; display: flex; flex-direction: column; }
+.toolbar { text-align: center; padding: 20px; background: #1a1a1a; color: #fff; }
+.toolbar h1 { margin-bottom: 10px; }
+.toolbar button { padding: 12px 24px; border: none; border-radius: 8px; background: #fff; color: #1a1a1a; font-weight: bold; cursor: pointer; font-size: 14px; }
+.toolbar button:hover { filter: brightness(0.9); }
+.hint { color: #888; font-size: 12px; margin-top: 8px; }
+.palette { flex: 1; display: flex; flex-wrap: wrap; }
+.swatch { flex: 1; min-width: 150px; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 24px; cursor: pointer; position: relative; transition: flex 0.2s; }
+.swatch:hover { flex: 1.3; }
+.hex-label { background: rgba(0,0,0,0.25); color: #fff; padding: 8px 14px; border-radius: 8px; font-family: 'Consolas', monospace; font-size: 14px; font-weight: bold; }
+.copied-tag { position: absolute; top: 16px; background: rgba(0,0,0,0.4); color: #fff; padding: 4px 10px; border-radius: 6px; font-size: 12px; opacity: 0; transition: opacity 0.2s; }
+.copied-tag.show { opacity: 1; }
